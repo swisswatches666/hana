@@ -1,4 +1,5 @@
-name = "hana"
+# ملف مؤقت: منصة Shopifly تستبدله تلقائياً بإعدادات متجرك بعد إنشاء المستودع.
+name = "shopifly-store-template"
 main = "src/index.js"
 compatibility_date = "2025-09-01"
 
@@ -7,6 +8,6 @@ directory = "./public"
 binding = "ASSETS"
 
 [vars]
-STORE_ID = "st_5BK6XtJLbIpT"
-STORE_NAME = "هنا"
-STORE_TYPE = "pi"
+STORE_ID = ""
+STORE_NAME = "My Store"
+STORE_TYPE = "external"
