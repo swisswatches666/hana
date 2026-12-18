@@ -1,0 +1,12 @@
+name = "hana"
+main = "src/index.js"
+compatibility_date = "2025-09-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[vars]
+STORE_ID = "st_5BK6XtJLbIpT"
+STORE_NAME = "هنا"
+STORE_TYPE = "pi"
